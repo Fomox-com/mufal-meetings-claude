@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "fomox",
+  "owner": {
+    "name": "Fomox Inc.",
+    "email": "support@mufal.com"
+  },
+  "description": "Official Fomox Inc. plugins for Claude Code.",
+  "version": "1.1.0",
+  "plugins": [
+    {
+      "name": "mufal-meetings",
+      "source": ".",
+      "description": "Bring dated Mufal meeting, transcript, decision, action, and project context into Claude Code.",
+      "version": "1.1.0",
+      "author": {
+        "name": "Fomox Inc.",
+        "email": "support@mufal.com"
+      },
+      "homepage": "https://mufal.com/mufal-for-claude-code",
+      "repository": "https://github.com/Fomox-com/mufal-meetings-claude",
+      "license": "Proprietary",
+      "category": "Productivity",
+      "tags": [
+        "meetings",
+        "transcripts",
+        "projects",
+        "context"
+      ],
+      "strict": true
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "mufal-meetings",
+  "version": "1.1.0",
+  "description": "Bring dated Mufal meeting, transcript, decision, action, and project context into Claude Code.",
+  "author": {
+    "name": "Fomox Inc.",
+    "email": "support@mufal.com",
+    "url": "https://mufal.com"
+  },
+  "homepage": "https://mufal.com/mufal-for-claude-code",
+  "repository": "https://github.com/Fomox-com/mufal-meetings-claude",
+  "license": "Proprietary",
+  "keywords": [
+    "meetings",
+    "transcripts",
+    "projects",
+    "decisions",
+    "actions",
+    "mufal"
+  ],
+  "mcpServers": "./.mcp.json"
+}
