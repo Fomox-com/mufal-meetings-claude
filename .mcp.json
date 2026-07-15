@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mufal": {
+      "type": "http",
+      "url": "https://admin.mufal.com/api/mcp"
+    }
+  }
+}
